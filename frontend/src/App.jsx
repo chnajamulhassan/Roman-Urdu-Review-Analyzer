@@ -21,7 +21,7 @@ import {
 
 const resources = [
   { title: "Dataset", description: "Pak Roman Urdu Sentiment Dataset", icon: Database, url: "https://huggingface.co/datasets/junaid008/pak_roman_urdu_sentiment", label: "Explore Dataset" },
-  { title: "GitHub Repository", description: "Source code and trained models", icon: Code2, url: "https://github.com/chnajamulhassan/Roman-Urdu-Review-Analyzer.git", label: "View Source Code" },
+  { title: "GitHub Repository", description: "Source code and trained models", icon: Code2, url: "https://github.com/chnajamulhassan/Roman-Urdu-Review-Analyzer", label: "View Source Code" },
   { title: "Project Report", description: "Complete project documentation", icon: FileText, url: "https://drive.google.com/file/d/1U_RmJl3oOZq7Ki8pGe5l-4v4guu1UF6-/view?usp=sharing", label: "View Project Report" },
   { title: "Presentation", description: "Project slides and results", icon: Presentation, url: "https://docs.google.com/presentation/d/1LxrWGWj8gXc1y3PDe6UZGYdt6Y8tPvXq/edit?usp=sharing&ouid=107662592479196420671&rtpof=true&sd=true", label: "View Presentation PPt" },
   { title: "Video Demo", description: "Project demonstration on YouTube", icon: Video, url: "https://youtu.be/Wvvgcdc4_LU", label: "View Project Demo" },

@@ -1,5 +1,4 @@
 fastapi
 uvicorn
-tensorflow==2.22.0
 numpy==2.4.6
-scikit-learn==1.6.1
+onnxruntime

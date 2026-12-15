@@ -62,10 +62,15 @@ function App() {
       setResult(null);
 
       const response = await axios.post(
-        `${import.meta.env.VITE_API_URL || "http://127.0.0.1:8000"}/predict`
+      `${import.meta.env.VITE_API_URL || "http://127.0.0.1:8000"}/predict`,
+        {
+          text: text
+        }
       );
 
       setResult(response.data);
+
+
     } catch (err) {
       setError(err.response?.data?.detail || "Unable to connect to the API.");
     } finally {
